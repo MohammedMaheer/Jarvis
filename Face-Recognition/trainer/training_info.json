@@ -1,0 +1,16 @@
+{
+  "model_type": "Enhanced LBPH",
+  "total_samples": 50,
+  "unique_people": 1,
+  "training_date": "2025-08-30 23:52:50",
+  "model_parameters": {
+    "radius": 2,
+    "neighbors": 16,
+    "grid_x": 8,
+    "grid_y": 8,
+    "threshold": 80.0
+  },
+  "people": {
+    "1234": 50
+  }
+}

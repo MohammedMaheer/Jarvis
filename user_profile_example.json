@@ -1,0 +1,21 @@
+{
+  "name": "User",
+  "preferences": {
+    "weather_location": "New York",
+    "news_categories": ["technology", "science", "ai"],
+    "music_genre": "electronic",
+    "wake_up_time": "07:00",
+    "sleep_time": "23:00",
+    "language": "English",
+    "temperature_unit": "Celsius"
+  },
+  "interests": [
+    "artificial intelligence",
+    "programming",
+    "space exploration",
+    "renewable energy"
+  ],
+  "conversation_history": [],
+  "learning_data": {},
+  "last_updated": "2025-08-30T17:44:25.000Z"
+}

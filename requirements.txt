@@ -1,0 +1,10 @@
+pyttsx3
+wikipedia
+SpeechRecognition
+opencv-contrib-python
+requests
+python-dotenv
+Pillow
+psutil
+pyjokes
+geocoder

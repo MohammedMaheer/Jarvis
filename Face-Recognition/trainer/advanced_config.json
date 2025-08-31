@@ -1,0 +1,9 @@
+{
+  "confidence_thresholds": {
+    "lbph": 50,
+    "eigen": 3000,
+    "fisher": 500
+  },
+  "trained_date": "2025-08-30T23:52:37.668802",
+  "model_count": 3
+}
